@@ -1,0 +1,21 @@
+.container {
+    background-color: #f5efef ;
+    color: white;
+    width: 100%vh;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .todo-app {
+        background-color: #ebe0e1;
+        
+    }
+
+    .todo-item {
+
+        background-color: #ee5466;
+        width: 500px;
+        height: 300px;
+    }
+}
